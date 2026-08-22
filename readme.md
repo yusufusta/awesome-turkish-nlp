@@ -56,6 +56,7 @@ The main focus is on **open source** tools, **downloadable** data and research *
 - [Turkish Wikipedia Dump](https://www.kaggle.com/mustfkeskin/turkish-wikipedia-dump)
 - [Turkish Positive/Negative/Notr Tweets](https://github.com/sercankulcu/twitterdata)
 - [Turkish Offensive Tweets](https://coltekin.github.io/offensive-turkish/)
+- [TekPedal Turkish EV Charging Intent Dataset](https://github.com/gokimedia/turkish-ev-charging-intents) - 192 synthetic-editorial Turkish EV queries across eight intent classes, with fixed splits and CC BY 4.0 licensing.
 
 ## Models
 - [BERTurk](https://github.com/stefan-it/turkish-bert) - Turkish BERT/DistilBERT and ELECTRA models
