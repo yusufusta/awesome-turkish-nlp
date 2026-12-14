@@ -64,6 +64,7 @@ The main focus is on **open source** tools, **downloadable** data and research *
 - [kuzgunlar/electra-turkish-ner](https://huggingface.co/kuzgunlar/electra-turkish-ner)
 - [dbmdz/bert-base-turkish-cased](https://huggingface.co/dbmdz/bert-base-turkish-cased)
 - [savasy/bert-base-turkish-sentiment-cased](https://huggingface.co/savasy/bert-base-turkish-sentiment-cased)
+- [WhisperTurbo-FP](https://huggingface.co/darkem0/whisperturbo-fp) - Apache-2.0 Turkish speech recognition model based on Whisper Large-v3 Turbo, with Transformers, CTranslate2 and whisper.cpp weights.
 - [More Models](https://huggingface.co/models?search=turkish)
 
 ## Resources
